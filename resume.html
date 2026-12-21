@@ -101,23 +101,7 @@
     <!-- Professional Summary -->
     <section class="resume-section tile-border">
       <h2>Professional Summary</h2>
-      <p>Computer Science graduate with hands-on experience building, testing, and optimizing system-level and AI-enabled software. Skilled in Linux, Python, C/C++, JavaScript, multithreading, and networked applications. Passionate about designing reliable, scalable, and secure software systems, debugging under constraints, and delivering tools that shape system behavior.</p>
-    </section>
-
-    <!-- Education -->
-    <hr class="divider-mosaic" aria-hidden="true">
-    <section class="resume-section tile-border">
-      <h2>Education</h2>
-      <ul class="resume-list">
-        <li>
-          <h3>Bachelor of Computer Science (Honours)</h3>
-          <p>Carleton University — Ottawa, ON | Summer 2025</p>
-          <ul class="resume-responsibilities">
-            <li>Carleton University Entrance Scholarship</li>
-            <li>Award of Excellence for International Students</li>
-          </ul>
-        </li>
-      </ul>
+      <p>Software developer with on-device AI and embedded C/C++ experience. I built a real-time emergency-sound detector that runs on a Raspberry Pi at 86.7% accuracy and sends instant Telegram alerts for sounds like fire alarms, smoke detectors, glass breaking, and baby crying, and I contributed to a 2,110-line C++/Qt health-monitoring codebase as part of a 4-person team. I build system-level software in Linux, Python, and C/C++; multithreaded, tested, and benchmarked.</p>
     </section>
 
     <!-- Technical Skills -->
@@ -125,13 +109,15 @@
     <section class="resume-section tile-border">
       <h2>Technical Skills</h2>
       <dl class="skills-grid">
-        <dt>Networking & Systems</dt>
+        <dt>Networking &amp; Systems</dt>
         <dd>
           <ul class="skill-chips">
             <li class="tag">Linux (Debian)</li>
             <li class="tag">TCP/IP</li>
+            <li class="tag">HTTP</li>
             <li class="tag">DNS</li>
-            <li class="tag">System Debugging</li>
+            <li class="tag">process/network control</li>
+            <li class="tag">system-level debugging</li>
           </ul>
         </dd>
         <dt>Languages</dt>
@@ -141,14 +127,17 @@
             <li class="tag">C</li>
             <li class="tag">C++</li>
             <li class="tag">JavaScript</li>
+            <li class="tag">TypeScript</li>
+            <li class="tag">Rust</li>
             <li class="tag">SQL</li>
           </ul>
         </dd>
-        <dt>Tools & Platforms</dt>
+        <dt>Tools &amp; Platforms</dt>
         <dd>
           <ul class="skill-chips">
             <li class="tag">Git</li>
             <li class="tag">Bash</li>
+            <li class="tag">React</li>
             <li class="tag">GCC</li>
             <li class="tag">Qt</li>
             <li class="tag">Electron</li>
@@ -156,21 +145,23 @@
             <li class="tag">QNX RTOS</li>
           </ul>
         </dd>
-        <dt>Testing & Automation</dt>
+        <dt>Testing &amp; Automation</dt>
         <dd>
           <ul class="skill-chips">
-            <li class="tag">Integration Testing</li>
-            <li class="tag">Performance Benchmarking</li>
-            <li class="tag">Multithreading</li>
-            <li class="tag">System Validation</li>
+            <li class="tag">Integration testing</li>
+            <li class="tag">performance benchmarking</li>
+            <li class="tag">multithreading</li>
+            <li class="tag">system validation</li>
+            <li class="tag">unittest</li>
           </ul>
         </dd>
-        <dt>Libraries & Databases</dt>
+        <dt>Libraries &amp; Databases</dt>
         <dd>
           <ul class="skill-chips">
             <li class="tag">TensorFlow</li>
             <li class="tag">OpenCV</li>
             <li class="tag">NumPy</li>
+            <li class="tag">OpenVINO</li>
             <li class="tag">PostgreSQL</li>
           </ul>
         </dd>
@@ -180,38 +171,35 @@
     <!-- Projects & Experience -->
     <hr class="divider-mosaic" aria-hidden="true">
     <section class="resume-section tile-border">
-      <h2>Projects & Software Development Experience</h2>
+      <h2>Projects &amp; Software Development Experience</h2>
       <ul class="resume-list">
         <li>
           <h3>Honours Project (A+) — Real-Time Emergency Sound Detection System</h3>
-          <p class="resume-date">Python, TensorFlow Lite, Raspberry Pi, Linux | August 2025</p>
+          <p class="resume-date">Python, TensorFlow Lite, Raspberry Pi, Linux | <a href="https://github.com/alhoussine04/Real-time-Emergency-Sound-Detection-System-with-YAMNet" target="_blank" rel="noopener noreferrer">Github</a> <a href="https://github.com/alhoussine04/Real-time-Emergency-Sound-Detection-System-with-YAMNet/blob/main/Project_Report_Real_Time_Audio_Classification_System.pdf" target="_blank" rel="noopener noreferrer">Paper</a> | August 2025</p>
+          <p>Built to detect emergency sounds (baby crying, glass breaking, fire alarms, smoke detectors) in real time on a low-power edge device, and alert the user instantly.</p>
           <ul class="resume-responsibilities">
-            <li>Designed and deployed a real-time, Linux-based system that pushed performance limits under CPU and memory constraints, emphasizing reliability, observability, and testability.</li>
-            <li>Built a real-time, edge-based audio classification system to detect critical emergency sounds with 86.7% accuracy.</li>
-            <li>Designed modular architecture separating data capture, preprocessing, inference, and alerting.</li>
-            <li>Developed multithreaded alerting and benchmarking frameworks for CPU and memory-constrained environments.</li>
-            <li>Created cross-platform test scripts for hardware integration validation.</li>
+            <li>Classified emergency sounds at 86.7% accuracy on a Pi test set using Google&#x27;s YAMNet TensorFlow Lite model (~4 MB), on a Raspberry Pi with 1 GB+ RAM.</li>
+            <li>Sent instant Telegram alerts on detection, and built a modular 4-stage pipeline separating data capture, preprocessing, inference, and alerting, with continuous PyAudio capture at 16 kHz.</li>
+            <li>Built automated test suites for system validation, Raspberry Pi compatibility, and integration testing, for Windows, Linux, and Raspberry Pi.</li>
           </ul>
         </li>
         <li>
           <h3>RaDoTech Health Monitoring System</h3>
-          <p class="resume-date">C/C++, Qt, PostgreSQL | December 2024</p>
+          <p class="resume-date">C/C++, Qt, PostgreSQL | <a href="https://github.com/kirat04/radotech/tree/Design" target="_blank" rel="noopener noreferrer">Github</a> | December 2024</p>
+          <p>A cross-platform simulator for a Ryodoraku-based health-monitoring system (measurements from body points, health analysis, and recommendations) built as a 4-person team project.</p>
           <ul class="resume-responsibilities">
-            <li>Worked in a 4-member team on a large C/C++ project emphasizing design correctness and system reliability.</li>
-            <li>Developed a cross-platform simulator using Qt and C/C++, contributing over 1,500 lines of production-quality code.</li>
-            <li>Translated functional requirements into UML use case, sequence, and state diagrams prior to implementation.</li>
-            <li>Collaborated cross-functionally to translate system requirements into UML-based designs and tested C++ implementations.</li>
-            <li>Worked closely with teammates to review designs, debug system-level issues, and iteratively improve software quality.</li>
+            <li>Owned 15 classes including HealthMetricVisualization, HistoryForm, UserManagement, StorageManager, and LoginForm, contributing to a 2,110-line Qt codebase (15 headers / 16 source files).</li>
+            <li>Built user management for up to 5 profiles per device with authentication, plus health dashboards, historical trends, and JSON-file storage.</li>
+            <li>Translated functional requirements into UML use case, sequence, and state diagrams prior to implementation, and reviewed designs with teammates.</li>
           </ul>
         </li>
         <li>
           <h3>LabCoat Workspace Manager</h3>
-          <p class="resume-date">Electron, Node.js, NextDNS | February 2026</p>
+          <p class="resume-date">Electron, Node.js, NextDNS | <a href="https://github.com/alhoussine04/LabCoat-Workspace-Manager" target="_blank" rel="noopener noreferrer">Github</a> | February 2026</p>
+          <p>Workspace-based desktop automation for focused, repeatable app environments. Define a workspace once, and have its rules applied automatically whenever it is active.</p>
           <ul class="resume-responsibilities">
-            <li>Built an Electron desktop app that enforces workspace rules for blocked, protected, auto-launch, and frozen processes with real-time monitoring.</li>
-            <li>Implemented program discovery and thumbnail visibility to streamline configuration and app selection.</li>
-            <li>Added network controls via hosts-file blocklists and NextDNS category filtering with a local DNS proxy and system DNS switching.</li>
-            <li>Designed IPC-driven architecture separating UI, enforcement, and background discovery with persistent user-data storage.</li>
+            <li>Built an Electron desktop app that enforces workspace rules for blocked, protected, auto-launch, and frozen processes, with real-time monitoring.</li>
+            <li>Implemented program discovery via a background worker, plus window thumbnails, running-window detection, Focus mode UI, and per-workspace status summaries. Added network controls via hosts-file blocklists and NextDNS category filtering.</li>
           </ul>
         </li>
       </ul>
@@ -224,11 +212,26 @@
       <ul class="resume-list">
         <li>
           <h3>Packing Associate</h3>
-          <p class="resume-date">Ottawa Valley Meats — Ottawa, ON</p>
+          <p class="resume-date">Ottawa Valley Meats - Ottawa, ON</p>
           <ul class="resume-responsibilities">
             <li>Packed and verified customer orders against specifications, maintaining accuracy and order completeness.</li>
             <li>Followed packing, safety, and hygiene procedures while meeting daily deadlines in a team-based environment.</li>
             <li>Coordinated with teammates and supervisors to resolve order discrepancies and keep workflow organized.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <hr class="divider-mosaic" aria-hidden="true">
+    <section class="resume-section tile-border">
+      <h2>Education</h2>
+      <ul class="resume-list">
+        <li>
+          <h3>Bachelor of Computer Science (Honours), Business Minor</h3>
+          <p>Carleton University, Ottawa, ON | Summer 2025</p>
+          <ul class="resume-responsibilities">
+            <li>Carleton University Entrance Scholarship, Award of Excellence for International Students</li>
           </ul>
         </li>
       </ul>
