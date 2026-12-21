@@ -101,7 +101,7 @@
     <!-- Professional Summary -->
     <section class="resume-section tile-border">
       <h2>Professional Summary</h2>
-      <p>Software developer with on-device AI and embedded C/C++ experience. I built a real-time emergency-sound detector that runs on a Raspberry Pi at 86.7% accuracy and sends instant Telegram alerts for sounds like fire alarms, smoke detectors, glass breaking, and baby crying, and I contributed to a 2,110-line C++/Qt health-monitoring codebase as part of a 4-person team. I build system-level software in Linux, Python, and C/C++; multithreaded, tested, and benchmarked.</p>
+      <p>Software developer with on-device AI, embedded C/C++, and full-stack mobile experience. I built a real-time emergency-sound detector on a Raspberry Pi with instant alerts, contributed to a 2,110-line C++/Qt health-monitoring codebase in a 4-person team, and built Household Hub, a cross-platform React Native/TypeScript app (~6,300 lines) with a Supabase backend, offline-first data, push notifications, and database-enforced sharing rules verified by 23 tests. I build system-level software in Linux, Python, and C/C++; multithreaded, tested, and benchmarked.</p>
     </section>
 
     <!-- Technical Skills -->
@@ -184,13 +184,13 @@
           </ul>
         </li>
         <li>
-          <h3>RaDoTech Health Monitoring System</h3>
-          <p class="resume-date">C/C++, Qt, PostgreSQL | <a href="https://github.com/kirat04/radotech/tree/Design" target="_blank" rel="noopener noreferrer">Github</a> | December 2024</p>
-          <p>A cross-platform simulator for a Ryodoraku-based health-monitoring system (measurements from body points, health analysis, and recommendations) built as a 4-person team project.</p>
+          <h3>Household Hub — Shared Household Management App</h3>
+          <p class="resume-date">React Native, TypeScript | December 2026</p>
+          <p>A cross-platform app (iOS/Android/web) where housemates share tasks, calendar events, a shopping list, and a live activity feed, with offline access, push notifications, and calendar sync.</p>
           <ul class="resume-responsibilities">
-            <li>Owned 15 classes including HealthMetricVisualization, HistoryForm, UserManagement, StorageManager, and LoginForm, contributing to a 2,110-line Qt codebase (15 headers / 16 source files).</li>
-            <li>Built user management for up to 5 profiles per device with authentication, plus health dashboards, historical trends, and JSON-file storage.</li>
-            <li>Translated functional requirements into UML use case, sequence, and state diagrams prior to implementation, and reviewed designs with teammates.</li>
+            <li>Built the full stack: a five-tab Expo Router app (~6,300 lines of TypeScript) over a Supabase backend. Built an offline-first data layer with TanStack Query persistence to SQLite on native</li>
+            <li>Enforced all sharing rules in the database keeping behavior consistent across every client.</li>
+            <li>Delivered push notifications end to end via database triggers. Wrote a 23-test database suite that applies every migration to an in-process Postgres (PGlite) and verifies each access rule by querying as three distinct simulated users.</li>
           </ul>
         </li>
         <li>
